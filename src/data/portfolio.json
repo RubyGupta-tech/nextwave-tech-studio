@@ -1,6 +1,14 @@
 {
     "sampleProjects": [
         {
+            "title": "CRM Onboarding Agent",
+            "description": "An autonomous multi-agent AI operations platform transforming complex Salesforce CRM onboarding into a 3-minute guided workflow. Built with AWS Strands & Bedrock Claude AI.",
+            "tags": ["AI Agents", "AWS Bedrock", "Salesforce CRM", "React 19"],
+            "image": "/images/portfolio/crm-agent.png",
+            "link": "https://crm-agent-ui.vercel.app/",
+            "color": "#3B82F6"
+        },
+        {
             "title": "Cartify",
             "description": "A modern, high-performance e-commerce storefront featuring summer collections, categorized shopping, and seamless user experience.",
             "tags": ["E-Commerce", "Fashion", "Full Stack"],
