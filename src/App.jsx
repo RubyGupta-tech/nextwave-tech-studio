@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+﻿import React, { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
@@ -16,6 +16,7 @@ import ShowcaseSlider from "../components/ShowcaseSlider";
 import ChatWidget from "../components/ChatWidget";
 import FinalCTA from "../components/FinalCTA";
 import PartnerBar from "../components/PartnerBar";
+import SuccessStories from "../components/SuccessStories";
 
 // Sub-pages
 import WebsiteCreation from "../components/pages/WebsiteCreation";
@@ -31,6 +32,7 @@ import PortfolioPage from "../components/pages/PortfolioPage";
 import AboutPage from "../components/pages/AboutPage";
 import ResourcesPage from "../components/pages/ResourcesPage";
 import NotFoundPage from "../components/pages/NotFoundPage";
+import QuantumLeapWealthCaseStudy from "../components/pages/QuantumLeapWealthCaseStudy";
 
 import AdminDashboard from "../components/AdminDashboard";
 
@@ -99,6 +101,7 @@ const Home = () => {
             <div className="reveal"><Services /></div>
             <div className="reveal"><Process /></div>
             <div className="reveal"><ShowcaseSlider /></div>
+            <div className="reveal"><SuccessStories /></div>
             <div className="reveal"><About /></div>
             {/* <div className="reveal"><PartnerBar /></div> */}
             <div className="reveal"><Testimonials /></div>
@@ -130,6 +133,7 @@ function AppContent() {
                 <Route path="/services/seo-marketing" element={<SEOMarketing />} />
                 <Route path="/services/ada-compliance" element={<ADACompliance />} />
                 <Route path="/resources" element={<ResourcesPage />} />
+                <Route path="/case-studies/quantum-leap-wealth" element={<QuantumLeapWealthCaseStudy />} />
                 <Route path="*" element={<NotFoundPage />} />
             </Routes>
             {!isAdmin && <Footer />}
