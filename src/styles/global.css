@@ -6609,3 +6609,223 @@ body {
         background: linear-gradient(to bottom, rgba(15, 23, 42, 0.85) 0%, rgba(15, 23, 42, 0.5) 60%, rgba(15, 23, 42, 0) 100%);
     }
 }
+
+
+/* ==========================================================================
+   PORTFOLIO CARD CATEGORY & ACTION BUTTONS + CASE STUDY QUICK FACTS
+   ========================================================================== */
+.portfolio-card-category {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.portfolio-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.portfolio-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.portfolio-action-btn.primary {
+    background: #0F172A;
+    color: #FFFFFF;
+}
+
+.portfolio-action-btn.primary:hover {
+    background: #1ABC9C;
+    color: #FFFFFF;
+}
+
+.portfolio-action-btn.secondary {
+    background: #FFFFFF;
+    color: #0F172A;
+    border: 1px solid #CBD5E1;
+}
+
+.portfolio-action-btn.secondary:hover {
+    border-color: #0F172A;
+    background: #F8FAFC;
+}
+
+.portfolio-action-btn.ghost {
+    background: rgba(26, 188, 156, 0.1);
+    color: #0D9488;
+}
+
+.portfolio-action-btn.ghost:hover {
+    background: #1ABC9C;
+    color: #FFFFFF;
+}
+
+.cs-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.cs-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 26px;
+    border-radius: 8px;
+    border: 1px solid rgba(248, 250, 252, 0.28);
+    background: rgba(255, 255, 255, 0.06);
+    color: #F8FAFC;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.cs-secondary-btn:hover {
+    border-color: #1ABC9C;
+    background: rgba(26, 188, 156, 0.15);
+    color: #FFFFFF;
+}
+
+.cs-quick-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+}
+
+.cs-fact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cs-fact-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #1ABC9C;
+}
+
+.cs-fact-value {
+    font-size: 15px;
+    font-weight: 500;
+    color: #F8FAFC;
+    line-height: 1.45;
+}
+
+.cs-fact-link {
+    color: #38BDF8;
+    text-decoration: none;
+}
+
+.cs-fact-link:hover {
+    text-decoration: underline;
+}
+
+.cs-preview-frame {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    margin-bottom: 44px;
+    background: #FFFFFF;
+}
+
+.cs-preview-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* ==========================================================================
+   CASE STUDY PAGE DARK THEME & READABILITY FIX (.cs-page)
+   ========================================================================== */
+.cs-page .page-content {
+    background-color: #0B1222;
+    color: #E2E8F0;
+}
+
+.cs-page .section-heading {
+    color: #FFFFFF;
+}
+
+.cs-page .content-block p {
+    color: #CBD5E1;
+}
+
+.cs-page .cs-metric-label,
+.cs-page .cs-role-title,
+.cs-page .cs-solution-body h4 {
+    color: #FFFFFF;
+}
+
+.cs-page .cs-metric-sub,
+.cs-page .cs-role-desc,
+.cs-page .cs-solution-body p,
+.cs-page .cs-challenge-item,
+.cs-page .cs-status-text p {
+    color: #CBD5E1;
+}
+
+.cs-page .cs-tech-badge {
+    color: #F8FAFC;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.16);
+}
+
+.cs-page .cs-solution-item {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.10);
+}
+
+.cs-page .cs-solution-num {
+    color: #1ABC9C;
+}
+
+.cs-page .service-block {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.cs-page .service-block h3 {
+    color: #FFFFFF;
+}
+
+.cs-page .service-block p {
+    color: #CBD5E1;
+}
+
+.cs-page .cta-section {
+    background: linear-gradient(145deg, #111C33, #0F172A);
+    border: 1px solid rgba(26, 188, 156, 0.25);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.cs-page .cta-section h2 {
+    color: #FFFFFF;
+}
+
+.cs-page .cta-section p {
+    color: #CBD5E1 !important;
+}

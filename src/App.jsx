@@ -1,4 +1,4 @@
-﻿import React, { useEffect } from "react";
+import React, { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
@@ -33,6 +33,7 @@ import AboutPage from "../components/pages/AboutPage";
 import ResourcesPage from "../components/pages/ResourcesPage";
 import NotFoundPage from "../components/pages/NotFoundPage";
 import QuantumLeapWealthCaseStudy from "../components/pages/QuantumLeapWealthCaseStudy";
+import MeridianCaseStudy from "../components/pages/MeridianCaseStudy";
 
 import AdminDashboard from "../components/AdminDashboard";
 
@@ -134,6 +135,7 @@ function AppContent() {
                 <Route path="/services/ada-compliance" element={<ADACompliance />} />
                 <Route path="/resources" element={<ResourcesPage />} />
                 <Route path="/case-studies/quantum-leap-wealth" element={<QuantumLeapWealthCaseStudy />} />
+                <Route path="/case-studies/meridian-company-portal" element={<MeridianCaseStudy />} />
                 <Route path="*" element={<NotFoundPage />} />
             </Routes>
             {!isAdmin && <Footer />}

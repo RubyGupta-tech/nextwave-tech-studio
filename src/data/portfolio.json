@@ -1,6 +1,17 @@
 {
     "sampleProjects": [
         {
+            "category": "Web Application · Internal Portal",
+            "title": "Meridian — Employee & Manager Company Portal",
+            "description": "A full-stack internal company portal unifying employee onboarding, payment receipts, 1x1 logs & manager feedback, vacation scheduling, and company-wide announcements in one clean workspace.",
+            "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS", "SQLite"],
+            "image": "/images/portfolio/meridian-portal.jpg",
+            "link": "https://meridian-company-portal.vercel.app/",
+            "sourceLink": "https://github.com/Rubygupta04/meridian-company-portal",
+            "caseStudyLink": "/case-studies/meridian-company-portal",
+            "color": "#0D9488"
+        },
+        {
             "title": "CRM Onboarding Agent",
             "description": "An autonomous multi-agent AI operations platform transforming complex Salesforce CRM onboarding into a 3-minute guided workflow. Built with AWS Strands & Bedrock Claude AI.",
             "tags": ["AI Agents", "AWS Bedrock", "Salesforce CRM", "React 19"],

@@ -18,6 +18,21 @@ const stories = [
         logo: "/logos/qlw-logo.png",
         number: "01",
     },
+    {
+        client: "Meridian Company Portal",
+        category: "Web Application · Internal Portal · Full-Stack SaaS Prototype",
+        headline: "One Calm, Unified Workspace for Payroll Receipts, 1x1 Coaching & Team Operations",
+        summary:
+            "A full-stack internal company portal unifying employee onboarding, payment receipts, 1x1 logs & manager feedback, vacation scheduling, and company-wide announcements in one clean workspace.",
+        tags: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "SQLite"],
+        status: "Live Demo",
+        statusColor: "#0D9488",
+        link: "/case-studies/meridian-company-portal",
+        accentColor: "#0D9488",
+        icon: "🧭",
+        logo: "/images/portfolio/meridian-portal.jpg",
+        number: "02",
+    },
     /*
     {
         client: "Open Space STL",
